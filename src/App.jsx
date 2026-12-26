@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 
 // const API = process.env.REACT_APP_API_URL || 'http://35.169.102.233:5000/api';
-const API = "/api';
+const API = "/api";
 
 function App() {
   const [todos, setTodos] = useState([]);
